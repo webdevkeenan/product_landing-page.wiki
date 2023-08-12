@@ -42,6 +42,20 @@ You can set custom names for the lines but I have not found a use for this yet. 
 
 ## Define CSS Grid Columns with grid-template-columns
 
+Using CSS Grid has been somewhat difficult to grasp at first. But I am having fun with it. It appears to be more precise than Flexbox.
+You can specify the exact amount of space you want your objects to take and the exact placement within the grid. With Flexbox you are limited to one dimension of movement across the X and Y axis. The items size can be set precisely
+
+```
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr: 
+  grid-template-rows: 1fr 1fr 1fr 1fr
+}
+```
+![Screenshot from 2023-08-12 19-06-32](https://github.com/webdevkeenan/product_landing-page/assets/42125735/20f5c647-d3b6-4e11-81f6-b217dea66ba1)
+
+
+
 ![Screenshot from 2023-08-12 16-37-05](https://github.com/webdevkeenan/product_landing-page/assets/42125735/8791f488-29cc-47aa-baf0-29bfbe5e0e20)
 
 

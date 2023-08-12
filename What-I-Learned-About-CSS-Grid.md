@@ -13,6 +13,10 @@ Like flexbox; you use the display property and add a value of "grid" to turn the
    display: grid;
 }
 ```
+
+![Screenshot from 2023-08-12 17-45-21](https://github.com/webdevkeenan/product_landing-page/assets/42125735/99bbcccf-0008-4a4b-9d3f-2c5dded9d19b)
+
+
 ## Visualize CSS Grid with DevTools
 
 CSS Grid can be viewed with the browsers development tools. (Right Click + Inspect)

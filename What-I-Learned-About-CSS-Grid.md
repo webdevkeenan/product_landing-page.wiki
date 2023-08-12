@@ -52,6 +52,9 @@ You can specify the exact amount of space you want your objects to take and the 
   grid-template-rows: 1fr 1fr 1fr 1fr
 }
 ```
+
+Using Grid template allows the user to create a "grid" (if you will). This grid will still be there even if the user does not have any grid items within the grid container.
+
 ![Screenshot from 2023-08-12 19-06-32](https://github.com/webdevkeenan/product_landing-page/assets/42125735/20f5c647-d3b6-4e11-81f6-b217dea66ba1)
 
 

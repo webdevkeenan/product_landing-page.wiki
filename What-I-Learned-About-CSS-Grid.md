@@ -35,7 +35,7 @@ ___________
 
 ## Visualize CSS Grid with DevTools
 
-CSS Grid can be viewed with the browsers development tools. (Right Click + Inspect)
+CSS Grid can be viewed with the browser's development tools. (Right Click + Inspect)
 You can set custom names for the lines but I have not found a use for this yet. This may be useful for more complex layouts but for now it seems to make my projects take longer to complete.
 
 ![Screenshot from 2023-08-12 15-15-25](https://github.com/webdevkeenan/product_landing-page/assets/42125735/31854b3e-862c-4613-b26e-a48e502a610e)

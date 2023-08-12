@@ -6,7 +6,7 @@ Writing down what I learned about CSS Grid to reinforce it. I also plan to recor
 
 ## Enabling Grid
 
-Like flexbox; you use the display property and add a value of "grid" to turn the items inside of a container to turn the items within it into "grid" items.
+Like flexbox; you use the display property and add a value of "grid" to turn the items inside of a container to turn the items within it into "grid" items. It appears that the grid items stretch to fill the entire space of the grid container unless otherwise specified.
 
 ```
 .Container {

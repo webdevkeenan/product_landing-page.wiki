@@ -1,1 +1,29 @@
-Placeholder Text
+# Objective 
+
+Writing down what I learned about CSS Grid to reinforce it. I also plan to record how I utilize it in my product landing page.
+
+# CSS GRID BASICS
+
+## Enabling Grid
+
+Like flexbox; you use the display property and add a value of "grid" to turn the items inside of a container to turn the items within it into "grid" items.
+
+```
+.Container {
+   display: grid;
+}
+```
+## Visualize CSS Grid with DevTools
+
+CSS Grid can be viewed with the browsers development tools. (Right Click + Inspect)
+![Screenshot from 2023-08-12 15-15-25](https://github.com/webdevkeenan/product_landing-page/assets/42125735/31854b3e-862c-4613-b26e-a48e502a610e)
+
+## Define CSS Grid Columns with grid-template-columns
+
+## Converting a Single-Column Layout
+
+## Adjust Row Heights in an Existing Layout
+
+## Combining Rows and Columns to Create Layouts
+
+## Paragraph Layout with CSS Grid

@@ -40,7 +40,7 @@ It's possible to set custom names for the lines but I have not found a use for t
 
 ![Screenshot from 2023-08-12 15-15-25](https://github.com/webdevkeenan/product_landing-page/assets/42125735/31854b3e-862c-4613-b26e-a48e502a610e)
 
-## Define CSS Grid Columns with grid-template-columns
+## Define CSS Grid Columns with grid-template (Columns and Rows)
 
 Using CSS Grid has been somewhat difficult to grasp at first. But I am having fun with it. It appears to be more precise than Flexbox.
 You can specify the exact amount of space you want your objects to take and the exact placement within the grid. With Flexbox you are limited to one dimension of movement across the X and Y axis. The items size can be set precisely with pixels. But it is best to use the "fr" (fraction) value. In most cases it is best to use relative units.

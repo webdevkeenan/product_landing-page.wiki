@@ -59,7 +59,52 @@ Using Grid template allows the user to create a "grid" (if you will). This grid 
 
 
 
-![Screenshot from 2023-08-12 16-37-05](https://github.com/webdevkeenan/product_landing-page/assets/42125735/8791f488-29cc-47aa-baf0-29bfbe5e0e20)
-
-
 ## Combining Rows and Columns to Create Layouts
+
+```
+HTML
+_________
+ <div class="container">
+        <div class="box" id="box1" style="background-color: #FF5722">FIRST</div>
+        <div class="box" id="box2" style="background-color: #FF9800">SECOND</div>
+
+</div>
+
+
+CSS
+_________
+
+.container {
+    margin: 0 auto;
+    width: 1000px;
+    height: 1000px;
+    border: 4px solid black;
+    /** Grid **/
+
+    /* Display: inline-grid; */
+    Display: grid;
+    grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+}
+
+#box1 {
+   grid-column-start: 2;
+   grid-row-start: 3;; 
+}
+
+#box2 {
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+
+.box {font-size: 1.5rem;}
+
+body {text-align: center;}
+
+
+
+
+```
+![Screenshot from 2023-08-13 19-38-24](https://github.com/webdevkeenan/product_landing-page/assets/42125735/1e982fe8-b880-4cea-8166-1e562d7a35f3)
+
+
+

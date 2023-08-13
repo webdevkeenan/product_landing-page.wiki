@@ -61,6 +61,8 @@ Using Grid template allows the user to create a "grid" (if you will). This grid 
 
 ## Combining Rows and Columns to Create Layouts
 
+Elements can be moved around the page by creating a rule for each element within a grid and then specifying the location you want to move them with grid-column-start (or end) and grid-row-start (or end). You can use this property and value to control the size of the element. This is much easier to use than flex-grow/flex-shrink. So far it looks like there are situations when either flexbox or css grid would be more useful than the other. In the example below I demonstrate moving two divs around in a grid. 
+
 ```
 HTML
 _________

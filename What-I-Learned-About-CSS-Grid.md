@@ -62,10 +62,4 @@ Using Grid template allows the user to create a "grid" (if you will). This grid 
 ![Screenshot from 2023-08-12 16-37-05](https://github.com/webdevkeenan/product_landing-page/assets/42125735/8791f488-29cc-47aa-baf0-29bfbe5e0e20)
 
 
-## Converting a Single-Column Layout
-
-## Adjust Row Heights in an Existing Layout
-
 ## Combining Rows and Columns to Create Layouts
-
-## Paragraph Layout with CSS Grid

@@ -110,3 +110,27 @@ body {text-align: center;}
 
 ## Span Keyword.
 
+I'm really starting to grasp how I can use CSS Grid for layouts. Two interesting properties are grid-area and the span keyword. 
+Grid area is just short hand to combine grid-row and grid-column. You can think of it this way:
+
+```
+.header {
+ grid-area: grid-row-start / grid-column-start / grid-row-end / grid-column-end;
+}
+```
+
+I rather just use grid row and grid column. It's great to understand this short hand but I feel like it may cause me to make mistakes or write code much more slowly.
+
+As far the span keyword. You can use it to fill the space after your starting point. This is an excellent technique and I can see myself using it often in the future. 
+
+```
+.header {
+  background-color: #f44336bb;
+  grid-column: 1 / span 5;
+  grid-row: 1 / 2;
+  grid-area: 1 / 1 / 2 / span 5;
+}
+
+```
+
+![Screenshot from 2023-08-13 20-42-42](https://github.com/webdevkeenan/product_landing-page/assets/42125735/b345eb50-fbb3-48fb-a03f-9fa1cb23acc4)

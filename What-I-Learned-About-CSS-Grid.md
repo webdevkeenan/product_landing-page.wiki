@@ -121,7 +121,7 @@ Grid area is just short hand to combine grid-row and grid-column. You can think 
 
 I rather just use grid row and grid column. It's great to understand this short hand but I feel like it may cause me to make mistakes or write code much more slowly.
 
-As far the span keyword. You can use it to fill the space after your starting point. This is an excellent technique and I can see myself using it often in the future. 
+As far the span keyword goes: You can use it to fill the space after your starting point. This is an excellent tool and I can see myself using it often in the future. 
 
 ```
 .header {

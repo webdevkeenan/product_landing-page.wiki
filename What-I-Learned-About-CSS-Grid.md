@@ -189,7 +189,7 @@ Empty spaces can be created by using a period in place of a name. As far as I ca
   grid-template-rows: repeat(4, 1fr);
   grid-template-areas: 
     ". . .header ."
-    ".article article article ."
+    ". article article article ."
     "nav article article article ads"
     ". . . . footer"
 }

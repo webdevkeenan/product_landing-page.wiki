@@ -133,4 +133,17 @@ As far the span keyword goes: You can use it to fill the space after your starti
 
 ```
 
+[BOOKMARK - IN PROGRESS]
+
+## The Grid Area Property is AWESOME.
+
+This is the happiest I have ever been with a layout property since understanding margin: 0 auto will center block elements with a specified width.
+
++ Grid-area naming 
++ Grid Area code
++ Complex grid-area
++ assigning sections in the container. 
++ selecting elements with grid area (within a rule)
+
+
 ![Screenshot from 2023-08-13 20-42-42](https://github.com/webdevkeenan/product_landing-page/assets/42125735/b345eb50-fbb3-48fb-a03f-9fa1cb23acc4)

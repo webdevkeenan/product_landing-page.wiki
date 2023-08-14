@@ -137,13 +137,45 @@ As far the span keyword goes: You can use it to fill the space after your starti
 
 ## The Grid Area Property is AWESOME.
 
-This is the happiest I have ever been with a layout property since understanding margin: 0 auto will center block elements with a specified width.
+This is the happiest I have ever been with a layout property since understanding margin: 0 auto will center block elements with a specified width. You can specify the position by assigning names within a grid. The name must be exactly the same as what you entered in the grid.
 
-+ Grid-area naming 
-+ Grid Area code
-+ Complex grid-area
-+ assigning sections in the container. 
-+ selecting elements with grid area (within a rule)
+```
+#container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-template-areas: 
+    "header header header header header"
+    "nav article article article ads"
+    "nav article article article ads"
+    "nav footer footer footer footer"
+
+}
+
+.header {
+  background-color: #f44336bb;
+  grid-area: header;
+}
+.nav {
+  background-color: #e91e63bb;
+grid-area: nav;
+}
+.article {
+  background-color: #9c27b0bb;
+grid-area: article;
+}
+
+.ads {
+  background-color: #673ab7bb;
+  grid-area: ads;
+}
+
+.footer {
+  background-color: #2196f3bb;
+  grid-area: footer;
+}
+
+```
 
 
 ![Screenshot from 2023-08-13 20-42-42](https://github.com/webdevkeenan/product_landing-page/assets/42125735/b345eb50-fbb3-48fb-a03f-9fa1cb23acc4)

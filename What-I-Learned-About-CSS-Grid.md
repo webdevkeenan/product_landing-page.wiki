@@ -137,7 +137,7 @@ As far the span keyword goes: You can use it to fill the space after your starti
 
 ## The Grid Area Property is AWESOME.
 
-This is the happiest I have ever been with a layout property since understanding margin: 0 auto will center block elements with a specified width. You can specify the position by assigning names within a grid. The name must be exactly the same as what you entered in the grid.
+This is the happiest I have ever been with a layout property since understanding margin: 0 auto will center block elements with a specified width. You can specify the position by assigning names within a grid. The name must be exactly the same as what you entered in the grid. Soace can be created by using a period in the place of a name.
 
 ```
 #container {
@@ -176,6 +176,26 @@ grid-area: article;
 }
 
 ```
+![Screenshot from 2023-08-14 13-38-20](https://github.com/webdevkeenan/product_landing-page/assets/42125735/688bea47-d2a4-4f30-ab30-ba8509f185ed)
 
 
-![Screenshot from 2023-08-13 20-42-42](https://github.com/webdevkeenan/product_landing-page/assets/42125735/b345eb50-fbb3-48fb-a03f-9fa1cb23acc4)
+Empty spaces can be created by using a period in place of a name. As far as I can tell by playing around with it; you have to leave one cell or the entire grid will break. Also certain cells (such as the inner cell) do not play as well. I will do more research on why this is the case.
+
+
+```
+#container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-template-areas: 
+    ". . .header ."
+    ".article article article ."
+    "nav article article article ads"
+    ". . . . footer"
+}
+```
+![Screenshot from 2023-08-14 18-16-30](https://github.com/webdevkeenan/product_landing-page/assets/42125735/8c7b4c9f-4f36-4186-8d13-74119df72754)
+
+
+
+

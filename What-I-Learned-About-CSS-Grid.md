@@ -196,6 +196,4 @@ Empty spaces can be created by using a period in place of a name. As far as I ca
 ```
 ![Screenshot from 2023-08-14 18-16-30](https://github.com/webdevkeenan/product_landing-page/assets/42125735/8c7b4c9f-4f36-4186-8d13-74119df72754)
 
-
-
-
+# [I will continue recording my progress at this link](https://github.com/webdevkeenan/study-journal/wiki/CSS-Grid)

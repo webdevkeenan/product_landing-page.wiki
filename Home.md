@@ -12,8 +12,6 @@ To create a product landing page. The layout will demonstrate my skill with CSS 
 
 ## v1.0 [My Design]
 
-Site will be built mobile first. Mobile design will rely on a single column layout and at desktop resolution. (About 1024px or so) I will use a media query to match the site to this design:
+Site will be built mobile first. Mobile design will rely on a single column layout when mobile and at desktop resolution (About 1024px) I will use a media query to match the site to the following design:
 
-*Note to self: Add fake phone number and business hours.
-
-![IMG_20230825_0001](https://github.com/webdevkeenan/product_landing-page/assets/42125735/1ff9f2c0-4212-45f5-9994-de00803972a4)
+![IMG_20230825_0002](https://github.com/webdevkeenan/product_landing-page/assets/42125735/9a8e06f6-6911-4c8a-b5c6-a50f9864a529)

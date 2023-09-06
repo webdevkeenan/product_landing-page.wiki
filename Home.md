@@ -19,5 +19,6 @@ Site will be built mobile first. Mobile design will rely on a single column layo
 
 
 ![Screenshot 2023-09-05 at 20-17-37 Second Gear Fitness Power Isn't Determined By Your Size But the size of your heart and dreams](https://github.com/webdevkeenan/product_landing-page/assets/42125735/39c33dfd-cc05-4bd6-9a8d-51f03fa1d9c9)
-![Screenshot 2023-09-05 at 20-26-11 Second Gear Fitness Power Isn't Determined By Your Size But the size of your heart and dreams](https://github.com/webdevkeenan/product_landing-page/assets/42125735/ac2e6b54-ca28-4b3a-8ee8-4142211dccfc)
+
+![Screenshot 2023-09-05 at 21-03-19 Second Gear Fitness Power Isn't Determined By Your Size But the size of your heart and dreams](https://github.com/webdevkeenan/product_landing-page/assets/42125735/bd1b1648-1770-4bda-bdee-fa2c2da1d7ab)
 
